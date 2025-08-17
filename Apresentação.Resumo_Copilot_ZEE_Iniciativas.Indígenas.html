@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resumo CPNU/2025 - ZEE e Reforma Agrária</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🌿 Estudo Interativo - CPNU/2025</h1>
+    <nav>
+      <ul>
+        <li><a href="#zee">ZEE</a></li>
+        <li><a href="#reforma">Reforma Agrária</a></li>
+        <li><a href="#indigenas">Gestão Indígena</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="zee">
+      <h2>📍 Zoneamento Ecológico-Econômico (ZEE)</h2>
+      <p>Instrumento técnico-político obrigatório para planejamento territorial sustentável.</p>
+      <button onclick="showPopup('popup1')">Ver exemplo de questão FGV</button>
+      <div class="popup" id="popup1">
+        <p>✅ O ZEE articula variáveis ecológicas, econômicas e sociais. É obrigatório para ações públicas e privadas. (Letra C)</p>
+        <button onclick="closePopup('popup1')">Fechar</button>
+      </div>
+      <div class="accordion">
+        <button class="accordion-btn">⚠️ Pegadinhas FGV</button>
+        <div class="accordion-content">
+          <ul>
+            <li>Confundir ZEE com mapeamento físico apenas</li>
+            <li>Afirmar que o ZEE é indicativo e não vinculante</li>
+            <li>Ignorar o papel do ZEE na regularização fundiária</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="reforma">
+      <h2>🌾 Reforma Agrária e Agricultura Familiar</h2>
+      <p>Redistribuição de terras como eixo de justiça social e desenvolvimento rural sustentável.</p>
+      <div class="accordion">
+        <button class="accordion-btn">📌 Fundamentos Teóricos</button>
+        <div class="accordion-content">
+          <ul>
+            <li>Lenin: proletarização do campesinato</li>
+            <li>Chayanov: racionalidade camponesa</li>
+            <li>Mann & Dickinson: limitações técnicas favorecem lógica familiar</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="indigenas">
+      <h2>🛖 Gestão Sustentável em Terras Indígenas</h2>
+      <p>Valorização do manejo etnoecológico e protagonismo indígena na conservação ambiental.</p>
+      <div class="accordion">
+        <button class="accordion-btn">🌱 Iniciativas Produtivas Sustentáveis</button>
+        <div class="accordion-content">
+          <ul>
+            <li>Agricultura agroecológica</li>
+            <li>Extrativismo sustentável</li>
+            <li>Ecoturismo comunitário</li>
+            <li>Artesanato com matéria-prima renovável</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="navigation">
+      <button onclick="navigate(-1)">⬅️ Anterior</button>
+      <button onclick="navigate(1)">➡️ Próximo</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Anderson Barcellos | CPNU/2025 - MDA</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
